@@ -2,8 +2,12 @@
 
 LiveContainer 高级后台多任务插件（dylib），当前版本 **v96**。
 
+## 上游项目
+
+本插件的上游项目是 [LiveContainer](https://github.com/LiveContainer/LiveContainer) —— 本项目是为 LiveContainer 开发的插件，运行在 LiveContainer 之内，依赖其多任务与 Tweaks 加载机制。感谢 LiveContainer 项目及其开发者提供的容器与多任务基础。
+
 给 LiveContainer 加一套自己的多任务界面：悬浮球入口、卡片式任务切换、全屏运行 guest app、实时内存显示。iPhone 和 iPad 都能用，布局分别适配。
-我啥也不懂，想要这个功能喊MUSE写的，有问题别问
+
 ## 功能
 
 - **悬浮球入口**：半透明毛玻璃圆球，三圈白色同心圆。自由拖动摆放，大小可调（设置里滑杆无级调节）。放在屏幕边缘时自动半隐藏。点按时放大、松手回弹。
@@ -61,5 +65,5 @@ LiveContainer 高级后台多任务插件（dylib），当前版本 **v96**。
 ## 说明
 
 - 插件只在 LiveContainer 本体内激活（检测到 `DecoratedAppSceneViewController` 才工作），guest app 里只跑内存上报，不接管界面。
-- 本项目与 LiveContainer、SideStore、StikDebug 官方无关。
+- 本项目是 LiveContainer 的第三方插件，与 LiveContainer、SideStore、StikDebug 官方无关；上游项目见上。
 - 许可证：MIT。
